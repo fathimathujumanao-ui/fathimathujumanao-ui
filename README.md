@@ -1,4 +1,21 @@
-## Hi there 👋
+
+# Hi, I'm Fathimathu Jumana O 
+
+🎓 BTech CSE Student  
+💡 Interested in Web Development & AI  
+🚀 Passionate about solving real-world problems  
+
+## 🔧 Skills
+- Languages: Python, C, Java, C++
+- Web: HTML, CSS
+- Tools: Git, GitHub
+
+## 📂 Projects
+- 🔹 Portfolio Optimization
+- 🔹 Flask Web App
+- 🔹 Medical Shop Management System
+- 🔹 Virtual Keyboard
+
 
 <!--
 **fathimathujumanao-ui/fathimathujumanao-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
