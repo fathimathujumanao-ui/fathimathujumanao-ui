@@ -3,7 +3,7 @@
 
 🎓 BTech CSE Student  
 💡 Interested in Web Development & AI  
- #  Passionate about solving real-world problems  
+    Passionate about solving real-world problems  
 
 ## 🔧 Skills
 - Languages: Python, C, Java, C++
